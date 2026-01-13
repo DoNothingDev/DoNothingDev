@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Byron 👋
 
-<!--
-**DoNothingDev/DoNothingDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Software Engineer specialized in Golang and distributed systems.
 
-Here are some ideas to get you started:
+I focus on building scalable, maintainable backend services using clean and hexagonal architectures, with experience in payment platforms and high-traffic systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+As a plus, I have working knowledge of frontend frameworks like React and Angular, and backend development with Node.js, which allows me to collaborate effectively across the full stack. I’m also comfortable learning and adapting to new programming languages and technologies when required.
+
+## Tech Stack
+- Golang
+- Clean / Hexagonal Architecture
+- REST & gRPC
+- SQL / NoSQL
+- Docker & Kubernetes
+- AWS / GCP
+- React, Angular, Node.js (working knowledge)
+
+## Interests
+- Backend architecture
+- Distributed systems
+- Payments & fintech
+- System reliability
+- Continuous learning
