@@ -4,7 +4,7 @@ Backend Software Engineer specialized in Golang and distributed systems.
 
 I focus on building scalable, maintainable backend services using clean and hexagonal architectures, with experience in payment platforms and high-traffic systems.
 
-As a plus, I have working knowledge of frontend frameworks like React and Angular, and backend development with Node.js, which allows me to collaborate effectively across the full stack. I’m also comfortable learning and adapting to new programming languages and technologies when required.
+As a plus, I have working knowledge of frontend frameworks like React and Angular, and backend development with Node.js, which allows me to collaborate effectively across the full stack. I’m comfortable learning and adapting to new programming languages and technologies.
 
 ## Tech Stack
 - Golang
